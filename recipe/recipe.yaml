@@ -1,5 +1,5 @@
 context:
-  version: "0.0.70"
+  version: "0.0.71"
 
 package:
   name: openinterpreter
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/openinterpreter/openinterpreter/archive/refs/tags/rust-v${{ version }}.tar.gz
-  sha256: eec03f4d411e8231f624ad10b7fde6c8f09b6afd89d77588414081f15a98dbb7
+  sha256: 0357c3be01a5540b523a74bef6d8d234f43d57092934bfbe1136307eb8ec189b
   patches:
     - patches/0001-isolate-conda-package-layout.patch
     - patches/0002-use-auditable-locked-package-builds.patch
